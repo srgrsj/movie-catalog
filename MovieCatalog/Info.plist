@@ -1,0 +1,26 @@
+<dict>
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key>
+        <false/>
+        <key>UISceneConfigurations</key>
+        <dict>
+            <key>UIWindowSceneSessionRoleApplication</key>
+            <array>
+                <dict>
+                    <key>UISceneConfigurationName</key>
+                    <string>Default Configuration</string>
+                    <key>UISceneDelegateClassName</key>
+                    <string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+                </dict>
+            </array>
+        </dict>
+    </dict>
+    <key>UIAppFonts</key>
+    <array>
+        <string>IBMPlexSans-Regular.ttf</string>
+        <string>IBMPlexSans-Medium.ttf</string>
+        <string>IBMPlexSans-SemiBold.ttf</string>
+        <string>IBMPlexSans-Bold.ttf</string>
+    </array>
+</dict>
